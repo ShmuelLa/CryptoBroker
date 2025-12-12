@@ -1,0 +1,16 @@
+### 1. **Repository Content Overview**  
+The repository `CryptoBroker` includes the following key files and directories:
+
+- **Core Files:**
+  - [README.md](https://github.com/harryvik990/CryptoBroker/blob/main/README.md): A file typically containing the project's overview and usage instructions.
+  - [LICENSE](https://github.com/harryvik990/CryptoBroker/blob/main/LICENSE): The license under which the project is distributed.
+  - [Makefile](https://github.com/harryvik990/CryptoBroker/blob/main/Makefile): Used to automate tasks like compilation or deployment.
+  - [settings.gradle](https://github.com/harryvik990/CryptoBroker/blob/main/settings.gradle) / [build.gradle](https://github.com/harryvik990/CryptoBroker/blob/main/build.gradle): Indicating this is a Gradle-based project.
+  - [gradle.properties](https://github.com/harryvik990/CryptoBroker/blob/main/gradle.properties) / [gradle/](https://github.com/harryvik990/CryptoBroker/tree/main/gradle): Gradle build-related files.
+
+- **Important Directories:**
+  - [app/](https://github.com/harryvik990/CryptoBroker/tree/main/app): Likely containing source code for the main application.
+  - [readme/](https://github.com/harryvik990/CryptoBroker/tree/main/readme): May contain additional documentation.
+  
+---
+
